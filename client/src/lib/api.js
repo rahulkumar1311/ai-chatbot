@@ -1,6 +1,20 @@
-const API_BASE = (import.meta.env.VITE_API_URL || '').replace(/\/$/, '');
+const rawApiUrl = import.meta.env.VITE_API_URL?.trim() || '';
+
+if (!rawApiUrl) {
+  console.error(
+    '[API] Missing VITE_API_URL environment variable. Set VITE_API_URL to your deployed backend URL and redeploy the frontend.'
+  );
+}
+
+const API_BASE = rawApiUrl.replace(/\/$/, '');
 
 async function request(path, options = {}) {
+  if (!API_BASE && import.meta.env.PROD) {
+    throw new Error(
+      'Backend API URL is not configured (VITE_API_URL is missing). Please set VITE_API_URL in Vercel and redeploy.'
+    );
+  }
+
   let response;
   try {
     response = await fetch(`${API_BASE}${path}`, {
