@@ -1,0 +1,211 @@
+{
+  "_note": "DEMO DATA — replace with real institute data before live use",
+  "institute": {
+    "name": "Sharma Classes",
+    "shortName": "SC",
+    "tagline": "Concept-First Coaching for Board Excellence, JEE & NEET Foundation in Jamui",
+    "heroBadge": "Admissions Open • Academic Session 2026–27",
+    "heroCta": "Chat karke fees jaano",
+    "secondaryCta": "Full Counsellor View",
+    "city": "Jamui, Bihar",
+    "establishedYear": 2014,
+    "trustBadges": [
+      {
+        "label": "Board & Foundation Results",
+        "value": "94% Distinction",
+        "detail": "Consistent district toppers in Class 10 & 12"
+      },
+      {
+        "label": "Personal Attention",
+        "value": "Max 35 / Batch",
+        "detail": "Small interactive classrooms with doubt clinics"
+      },
+      {
+        "label": "Trusted Legacy",
+        "value": "Since 2014",
+        "detail": "12+ years mentoring students in Jamui"
+      }
+    ]
+  },
+  "contact": {
+    "phone": "+91 98765 43210",
+    "whatsappNumber": "919876543210",
+    "whatsappPrefill": "Namaste Sharma Classes! Mujhe courses, fees aur admission ke baare mein jaankari chahiye.",
+    "email": "sharmaclasses.jamui@gmail.com",
+    "address": "Main Road, Near Bus Stand, Jamui, Bihar 811307",
+    "landmark": "Opposite Central Bank, 2nd Floor, Vidya Complex, Near Bus Stand",
+    "officeHours": "8:00 AM – 8:00 PM, Monday–Saturday"
+  },
+  "courses": [
+    {
+      "id": "class-9-10",
+      "name": "Class 9–10 Foundation",
+      "boards": ["CBSE", "BSEB (Bihar Board)"],
+      "subjects": ["Mathematics", "Science (Physics, Chemistry, Biology)", "English", "Social Studies (SST)"],
+      "feeMonthly": "₹1,500/month",
+      "feeNumeric": 1500,
+      "highlights": [
+        "Complete NCERT + Board exam mastery",
+        "Weekly chapter-wise tests & OMR practice",
+        "Special English & SST answer-writing workshops"
+      ]
+    },
+    {
+      "id": "class-11-12-science",
+      "name": "Class 11–12 Science",
+      "boards": ["CBSE", "BSEB (Bihar Board)"],
+      "subjects": ["Physics", "Chemistry", "Mathematics", "Biology"],
+      "feeMonthly": "₹2,500/month",
+      "feeNumeric": 2500,
+      "highlights": [
+        "Deep conceptual lectures + numerical drills",
+        "Board practical & derivation notebooks",
+        "Bi-weekly unit tests with parent progress reports"
+      ]
+    },
+    {
+      "id": "jee-neet-foundation",
+      "name": "JEE / NEET Foundation",
+      "boards": ["Class 11–12 Integrated & Target Batches"],
+      "subjects": ["Physics", "Chemistry", "Mathematics (JEE) / Biology (NEET)"],
+      "feeMonthly": "₹4,000/month",
+      "feeNumeric": 4000,
+      "highlights": [
+        "Structured DPPs (Daily Practice Problems) & mock test series",
+        "Previous 15 years JEE Main & NEET PYQ analysis",
+        "1-on-1 faculty doubt resolution sessions"
+      ]
+    }
+  ],
+  "batches": {
+    "scheduleNote": "Separate batches for CBSE & Bihar Board (Hindi/English medium) across Morning and Evening shifts.",
+    "slots": [
+      {
+        "name": "Morning Shift",
+        "timing": "6:00 AM – 9:00 AM",
+        "days": "Monday to Saturday",
+        "idealFor": "Students with daytime school schedules"
+      },
+      {
+        "name": "Evening Shift",
+        "timing": "4:00 PM – 8:00 PM",
+        "days": "Monday to Saturday",
+        "idealFor": "After-school classes & JEE/NEET Foundation drills"
+      }
+    ],
+    "doubtSessions": "Every Saturday (last 45 minutes) + Dedicated Sunday Test Series"
+  },
+  "faculty": [
+    {
+      "name": "Er. Rakesh Sharma",
+      "role": "Founder & Senior Physics Faculty",
+      "subject": "Physics",
+      "qualification": "B.Tech",
+      "experience": "12 years"
+    },
+    {
+      "name": "Dr. Priya Verma",
+      "role": "Head of Biology",
+      "subject": "Biology",
+      "qualification": "M.Sc, PhD",
+      "experience": "9 years"
+    },
+    {
+      "name": "Md. Imran Ansari",
+      "role": "Senior Mathematics Faculty",
+      "subject": "Mathematics",
+      "qualification": "M.Sc",
+      "experience": "10 years"
+    },
+    {
+      "name": "Sneha Kumari",
+      "role": "Chemistry Faculty",
+      "subject": "Chemistry",
+      "qualification": "M.Sc",
+      "experience": "7 years"
+    },
+    {
+      "name": "Amit Kumar",
+      "role": "Foundation Humanities & English Faculty",
+      "subject": "English & SST (Class 9–10)",
+      "qualification": "M.A",
+      "experience": "6 years"
+    }
+  ],
+  "admissionProcess": [
+    {
+      "step": 1,
+      "title": "Free Counselling & Demo Class",
+      "description": "Visit our Jamui centre or book via WhatsApp/chat to attend 2 free demo classes with your parent/guardian."
+    },
+    {
+      "step": 2,
+      "title": "Batch Assessment & Slot Selection",
+      "description": "Select your preferred Morning (6–9 AM) or Evening (4–8 PM) batch based on school timings and board."
+    },
+    {
+      "step": 3,
+      "title": "Form & Document Submission",
+      "description": "Fill out the offline admission form at the reception desk and submit required verification documents."
+    },
+    {
+      "step": 4,
+      "title": "Fee Payment & ID Card Issue",
+      "description": "Pay the first month or annual fee (with applicable discounts) to receive your student ID card and study modules."
+    }
+  ],
+  "documentsRequired": [
+    "2 passport-size photographs of the student",
+    "Photocopy of student's Aadhaar Card",
+    "Previous class marksheet / report card photocopy",
+    "Parent/Guardian's active mobile number for attendance & test SMS updates"
+  ],
+  "discounts": [
+    {
+      "name": "Sibling Discount",
+      "benefit": "10% off on monthly tuition fee",
+      "condition": "Applicable when two or more siblings study at Sharma Classes simultaneously."
+    },
+    {
+      "name": "One-Time Annual Payment Discount",
+      "benefit": "15% off on total annual fee",
+      "condition": "Applicable when paying the full 12-month course fee upfront at admission."
+    }
+  ],
+  "quickReplies": [
+    "Fees kya hai?",
+    "Courses kaun se hain?",
+    "Batch timings?",
+    "Admission kaise hoga?"
+  ],
+  "faqs": [
+    {
+      "question": "Kya demo class free hai?",
+      "answer": "Haan, har naye student ko admission se pehle 2 din ki free demo class milti hai taaki woh teaching style samajh sake."
+    },
+    {
+      "question": "Kya Hindi medium aur English medium dono ke liye batches hain?",
+      "answer": "Haan, CBSE (English medium) aur Bihar Board (Hindi & English medium) ke liye alag-alag batches chalte hain."
+    },
+    {
+      "question": "Monthly fee ke alawa koi extra charge lagta hai?",
+      "answer": "Nahi, study notes aur weekly test series monthly fee mein hi included hain. Koi hidden registration charge nahi hai."
+    },
+    {
+      "question": "Scholarship ya fee discount milta hai kya?",
+      "answer": "Haan! Sibling admission par 10% discount aur one-time annual fee payment par 15% discount milta hai."
+    },
+    {
+      "question": "Test aur parents ko progress report kaise milti hai?",
+      "answer": "Har week chapter tests hote hain aur har 15 din mein test marks & attendance parents ke mobile par bheje jaate hain."
+    },
+    {
+      "question": "Agar koi class miss ho jaaye toh backup milta hai?",
+      "answer": "Haan, Saturday doubt clinic mein faculty missed topic cover karwati hai aur printed notes bhi milte hain."
+    },
+    {
+      "question": "Online classes available hain kya?",
+      "answer": "Abhi Sharma Classes sirf offline classroom coaching Jamui centre par provide karta hai. Online live batches abhi available nahi hain."
+    }
+  ]
+}
